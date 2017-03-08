@@ -4,7 +4,7 @@ The Tripel Intermediate Language Compiler allows you to translate an high level 
 The binary structure of a program is described with an easy XML format, instead the code contained in each function is represented by a very simple and clear assembly (no prefixes etc..).
 
 ## Sections
-+ XML Structure of a source file 
++ [[XML Structure of a source file|XML-Structure-of-a-TIL-source-file]]
 + [[Compiler API|TIL-Compiler-API]]
 
 ### Screenshot
