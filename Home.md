@@ -5,7 +5,7 @@ The binary structure of a program is described with an easy XML format, instead 
 
 ## Sections
 + [[XML Structure of a source file|XML-Structure-of-a-TIL-source-file]]
-+ [[Instructions listing|Tripel-Instruction-Listrings]]
++ [[Instructions list|Tripel-Instructions-List]]
 + [[Compiler API|TIL-Compiler-API]]
 
 ### Screenshot
