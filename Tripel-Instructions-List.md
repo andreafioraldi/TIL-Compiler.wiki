@@ -1,3 +1,8 @@
+### Legend
++ `[num]` is the size in bytes of an object
++ `?` indicates that an object has variable size in the bytecode
++ `a, ... , b -> c` represents the stack change, where `b` is the stack's top and `a` the last operand in stack needed  for the instruction evaluation.
+
 Name | Opcode (hex) | Opcode (bin) | Parameters | Stack (before->after) | Description
 ---- | ------------ | ------------ | ---------- | --------------------- | ------------
 nop | 0 | 00000000 | | | do nothing
