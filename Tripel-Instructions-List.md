@@ -26,24 +26,24 @@ at_1 | 11 | 10001000 | | pointer ->  val | get the element 1 from an array
 at_2 | 12 | 10010000 | | pointer ->  val | get the element 2 from an array
 at_3 | 13 | 10011000 | | pointer -> val | get the element 3 from an array
 ad_at | 14 | 10100000 | | index, pointer -> pointer | get the address of an element from an array
-ad_at_c | 15 | 10101000 | imm[4] | pointer -> pointer | get the address of an element from an array (constant index)
-ad_at_1 | 16 | 10110000 |   |  ->  |
-ad_at_2 | 17 | 10111000 |   |  ->  |
-ad_at_3 | 18 | 11000000 |   |  ->  |
-field | 19 | 11001000 |   |  ->  |
-field_0 | 1a | 11010000 |   |  ->  |
-field_1 | 1b | 11011000 |   |  ->  |
-field_2 | 1c | 11100000 |   |  ->  |
-field_3 | 1d | 11101000 |   |  ->  |
-pt_field | 1e | 11110000 |   |  ->  |
-pt_field_0 | 1f | 11111000 |   |  ->  |
-pt_field_1 | 20 | 10000000 |   |  ->  |
-pt_field_2 | 21 | 10000100 |   |  ->  |
-pt_field_3 | 22 | 10001000 |   |  ->  |
-ad_field | 23 | 10001100 |   |  ->  |
-ad_field_0 | 24 | 10010000 |   |  ->  |
-ad_field_1 | 25 | 10010100 |   |  ->  |
-ad_field_2 | 26 | 10011000 |   |  ->  |
+ad_at_c | 15 | 10101000 | index[4] | pointer -> pointer | get the address of an element from an array (constant index)
+ad_at_1 | 16 | 10110000 | | pointer -> pointer | get the address of the element 1 from an array
+ad_at_2 | 17 | 10111000 | | pointer -> pointer | get the address of the element 2 from an array
+ad_at_3 | 18 | 11000000 | | pointer -> pointer | get the address of the element 3 from an array
+field | 19 | 11001000 | index[2] | pointer -> val | get a field from a structure
+field_0 | 1a | 11010000 | | pointer -> val | get the field 0 from a structure
+field_1 | 1b | 11011000 | | pointer -> val | get the field 1 from a structure
+field_2 | 1c | 11100000 | | pointer -> val | get the field 2 from a structure
+field_3 | 1d | 11101000 | | pointer -> val | get the field 2 from a structure
+pt_field | 1e | 11110000 | |  ->  |
+pt_field_0 | 1f | 11111000 | |  ->  |
+pt_field_1 | 20 | 10000000 | |  ->  |
+pt_field_2 | 21 | 10000100 | |  ->  |
+pt_field_3 | 22 | 10001000 | |  ->  |
+ad_field | 23 | 10001100 | |  ->  |
+ad_field_0 | 24 | 10010000 | |  ->  |
+ad_field_1 | 25 | 10010100 | |  ->  |
+ad_field_2 | 26 | 10011000 | |  ->  |
 ad_field_3 | 27 | 10011100 |   |  ->  |
 ad_pt_field | 28 | 10100000 |   |  ->  |
 ad_pt_field_0 | 29 | 10100100 |   |  ->  |
