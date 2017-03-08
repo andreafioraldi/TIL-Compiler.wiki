@@ -6,3 +6,7 @@ The binary structure of a program is described with an easy XML format, instead 
 ## Sections
 + XML Structure of a TIL source file 
 + [[Compiler API|TIL-Compiler-API]]
+
+### Screenshot
+
+![til_screen_1](http://andreafioraldi.altervista.org/tilc_screenshot.png)
