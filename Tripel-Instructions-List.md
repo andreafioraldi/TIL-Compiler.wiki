@@ -1,25 +1,25 @@
 Name | Opcode (hex) | Opcode (bin) | Parameters | Stack (before->after) | Description
 ---- | ------------ | ------------ | ---------- | --------------------- | ------------
 nop | 0 | 00000000 | | | do nothing
-ld_i8 | 1 | 10000000 | imm |  -> number | load a signed char on the stack
-ld_u8 | 2 | 10000000 | imm | -> number | load an unsigned char on the stack
-ld_i16 | 3 | 11000000 | imm |  -> number | load a signed short on the stack
-ld_u16 | 4 | 10000000 | imm | -> number | load an unsigned char on the stack
-ld_i32 | 5 | 10100000 | imm | -> number | load a signed int on the stack
-ld_u32 | 6 | 11000000 | imm | ->  | load an unsigned char on the stack
-ld_i64 | 7 | 11100000 |   |  ->  |
-ld_u64 | 8 | 10000000 |   |  ->  |
-ld_f32 | 9 | 10010000 |   |  ->  |
-ld_f64 | a | 10100000 |   |  ->  |
-ld_null | b | 10110000 |   |  ->  |
-ld_str | c | 11000000 |   |  ->  |
-addr | d | 11010000 |   |  ->  |
-val | e | 11100000 |   |  ->  |
-at | f | 11110000 |   |  ->  |
-at_c | 10 | 10000000 |   |  ->  |
-at_1 | 11 | 10001000 |   |  ->  |
-at_2 | 12 | 10010000 |   |  ->  |
-at_3 | 13 | 10011000 |   |  ->  |
+ld_i8 | 1 | 10000000 | imm[1] |  -> number | load a signed char on the stack
+ld_u8 | 2 | 10000000 | imm[1] | -> number | load an unsigned char on the stack
+ld_i16 | 3 | 11000000 | imm[2] |  -> number | load a signed short on the stack
+ld_u16 | 4 | 10000000 | imm[2] | -> number | load an unsigned char on the stack
+ld_i32 | 5 | 10100000 | imm[4] | -> number | load a signed int on the stack
+ld_u32 | 6 | 11000000 | imm[4] | ->  | load an unsigned char on the stack
+ld_i64 | 7 | 11100000 | imm[8] | -> number | load a signed long on the stack
+ld_u64 | 8 | 10000000 | imm[8] | -> number | load an unsigned long on the stack
+ld_f32 | 9 | 10010000 | imm[4] | -> number | load a 32 bit float on the stack
+ld_f64 | a | 10100000 | imm[8] | -> number | load a 64 bit float on the stack
+ld_null | b | 10110000 |  | -> pointer | load the null pointer on the stack
+ld_str | c | 11000000 | index[2] | -> pointer | load a string pointer on the stack from the strings pool
+addr | d | 11010000 | | var -> pointer | get the address of a var
+val | e | 11100000 | | pointer -> var | dereference a pointer
+at | f | 11110000 | | index, pointer -> var | get an element from an array
+at_c | 10 | 10000000 | imm[4] | pointer ->  var | get an element from an array (constant index)
+at_1 | 11 | 10001000 | | pointer ->  var | get the element 1 from an array
+at_2 | 12 | 10010000 | | pointer ->  var | get the element 2 from an array
+at_3 | 13 | 10011000 | |  ->  | get the element 3 from an array
 ad_at | 14 | 10100000 |   |  ->  |
 ad_at_c | 15 | 10101000 |   |  ->  |
 ad_at_1 | 16 | 10110000 |   |  ->  |
