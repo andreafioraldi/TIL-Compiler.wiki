@@ -20,23 +20,23 @@ ld_null | b | 10110000 |  | -> pointer | load the null pointer on stack
 ld_str | c | 11000000 | index[2] | -> pointer | load a string pointer on stack from the strings pool
 addr | d | 11010000 | | var -> pointer | get the address of a var
 val | e | 11100000 | | pointer -> val | dereference a pointer
-at | f | 11110000 | | index, pointer -> val | get an element from an array
+at | f | 11110000 | | pointer, index -> val | get an element from an array
 at_c | 10 | 10000000 | imm[4] | pointer ->  val | get an element from an array (constant index)
 at_1 | 11 | 10001000 | | pointer ->  val | get the element 1 from an array
 at_2 | 12 | 10010000 | | pointer ->  val | get the element 2 from an array
 at_3 | 13 | 10011000 | | pointer -> val | get the element 3 from an array
-ad_at | 14 | 10100000 | | index, pointer -> pointer | get the address of an element from an array
+ad_at | 14 | 10100000 | | pointer, index -> pointer | get the address of an element from an array
 ad_at_c | 15 | 10101000 | index[4] | pointer -> pointer | get the address of an element from an array (constant index)
 ad_at_1 | 16 | 10110000 | | pointer -> pointer | get the address of the element 1 from an array
 ad_at_2 | 17 | 10111000 | | pointer -> pointer | get the address of the element 2 from an array
 ad_at_3 | 18 | 11000000 | | pointer -> pointer | get the address of the element 3 from an array
-field | 19 | 11001000 | index[2] | pointer -> val | get a field from a structure
-field_0 | 1a | 11010000 | | pointer -> val | get the field 0 from a structure
-field_1 | 1b | 11011000 | | pointer -> val | get the field 1 from a structure
-field_2 | 1c | 11100000 | | pointer -> val | get the field 2 from a structure
-field_3 | 1d | 11101000 | | pointer -> val | get the field 2 from a structure
-pt_field | 1e | 11110000 | |  ->  |
-pt_field_0 | 1f | 11111000 | |  ->  |
+field | 19 | 11001000 | index[2] | struct -> val | get a field from a structure
+field_0 | 1a | 11010000 | | struct -> val | get the field 0 from a structure
+field_1 | 1b | 11011000 | | struct -> val | get the field 1 from a structure
+field_2 | 1c | 11100000 | | struct -> val | get the field 2 from a structure
+field_3 | 1d | 11101000 | | struct -> val | get the field 2 from a structure
+pt_field | 1e | 11110000 | index[2] | pointer -> val | get a field from a structure pointer
+pt_field_0 | 1f | 11111000 | | pointer -> val | get the field 0 from a structure pointer
 pt_field_1 | 20 | 10000000 | |  ->  |
 pt_field_2 | 21 | 10000100 | |  ->  |
 pt_field_3 | 22 | 10001000 | |  ->  |
