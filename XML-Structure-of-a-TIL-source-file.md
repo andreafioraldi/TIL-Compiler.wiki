@@ -1,7 +1,8 @@
-`[something]` represents a generic object of the type 'somthing'.
+### Legend
++ `[something]` represents a generic object of the type 'somthing'.
++ `[...]` means that the last node can be repeated or omitted
 
-`[...]` means that the last node can be repeated or omitted
-
+### Template
 ```xml
 <til version="[number]">
 	<strings>
