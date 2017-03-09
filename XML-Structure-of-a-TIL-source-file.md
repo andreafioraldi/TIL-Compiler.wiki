@@ -1,5 +1,5 @@
 ### Legend
-+ `[something]` represents a generic object of the type 'somthing'.
++ `[something]` represents a generic object of the type 'something'.
 + `[...]` means that the last node can be repeated or omitted
 
 ### Template
